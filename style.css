@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nura Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Nura Studio</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contenedor-tarjetas">
+            <article class="tarjeta">
+                <h2>Casual</h2>
+                <p>Es el estilo del día a día, centrado en la comodidad pero con un toque arreglado.    </p>
+            </article>
+            <article class="tarjeta">
+                <h2>Streetwear</h2>
+                <p>Nacido de la cultura del skate, el hip-hop y la moda callejera. Es un estilo que prioriza la comodidad extrema, la cultura pop</p>
+            </article>
+            <article class="tarjeta">
+                <h2>Clasico</h2>
+                <p>Se basa en la elegancia atemporal. No sigue modas pasajeras; prefiere prendas de alta calidad y cortes limpios que nunca pasan de moda.</p>
+            </article>
+        </section>
+        <section class="galeria">
+            <img src="img/foto1.jpg" alt="Imagen 1">
+            <img src="img/foto2.jpg" alt="Imagen 2">
+            <img src="img/foto3.jpg" alt="Imagen 3">
+        </section>
+        <section>
+            <h2>Contactanos</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre"><br><br>
+                <label for="mensaje">Mensaje</label><br>
+                <textarea id="mensaje" name="maensaje"></textarea><br><br>
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Mi sitio web.Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
